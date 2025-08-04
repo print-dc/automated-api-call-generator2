@@ -1,0 +1,16 @@
+# Ignore Python virtual environments
+venv/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore generated clients
+python-client/
+generated_code/
+
+# Ignore ngrok binaries
+ngrok-v3-stable-windows-amd64/
+
+# Ignore IDE configs (optional)
+*.vscode/
